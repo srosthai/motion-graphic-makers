@@ -15,10 +15,25 @@ Look at a snapshot of every scene and every transition. All of these must be tru
 - **Reading time:** each text stays long enough to read twice at a normal pace.
 - **Captions:** spoken words have captions that match the script, and never cover key content.
 - **Consistency:** at most two type families and one small palette.
-- **Motion:** nothing moves without a reason, jumps, or stops half-finished at a cut.
+- **Motion:** nothing moves without a reason, jumps, or stops half-finished at a cut. Scenes are linked by an object or a camera move, not only by fades.
 - **Ending:** the last scene has one clear call to action, if the video has a goal, and holds for at least two seconds.
 
 Avoid generic gradients, filler text and effects that do not serve the message.
+
+## Render without libx264
+
+Fallback encoders at default settings can leave specks and wrong colors. Render lossless frames, then encode them with a high bitrate and correct color tags:
+
+```bash
+npx hyperframes render . --format png-sequence --fps 60 -o frames
+ffmpeg -framerate 60 -i frames/frame_%06d.png \
+  -vf "scale=in_range=pc:out_range=tv:out_color_matrix=bt709,format=yuv420p" \
+  -c:v libopenh264 -b:v 14M \
+  -colorspace bt709 -color_primaries bt709 -color_trc bt709 -color_range tv \
+  -movflags +faststart renders/final.mp4
+```
+
+This makes a silent file. For a film with sound, add the finished mix as a second input with `-i mix.wav -c:a aac -b:a 192k`. Delete the frames after the checks pass.
 
 ## After every render
 

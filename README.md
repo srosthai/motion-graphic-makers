@@ -11,11 +11,11 @@ It is Khmer first and multilingual.
 
 | Animation | Opening | Ending |
 | :---: | :---: | :---: |
-| <img src="docs/kafe-demo.gif" width="240" alt="Animated title card: a coffee cup rises under a Khmer headline, then becomes a clock that lands on six"> | <img src="docs/kafe-demo-opening.png" width="240" alt="Khmer headline above the English line Fresh coffee, every morning, with a coffee cup seen from above"> | <img src="docs/kafe-demo-ending.png" width="240" alt="Kafe Demo, Open daily 6 AM, with the cup as a clock showing six"> |
+| <img src="docs/kafe-demo.gif" width="240" alt="Animated title card: the camera starts inside a cup of coffee with a Khmer headline, pulls back to show the cup, and the cup becomes a clock at six"> | <img src="docs/kafe-demo-opening.png" width="240" alt="Large Khmer headline above the English line Fresh coffee, every morning, on a dark coffee surface with thin ripples"> | <img src="docs/kafe-demo-ending.png" width="240" alt="Kafe Demo, Open daily 6 AM, under a cup of coffee whose hands show six"> |
 
-This 8-second silent title card was made while testing the skill, from this prompt. Kafe Demo is not a real shop.
+This 8-second silent title card uses the skill's [modern, minimal style](skills/motion-graphic-maker/references/style.md): one object, one camera move, three colors. The GIF is reduced. See the [smooth 60 fps version](https://skills.srosthai.me/motion-graphic-maker/). Kafe Demo is not a real shop.
 
-> Make an 8-second silent vertical title card for a coffee shop called Kafe Demo. Khmer headline «កាហ្វេស្រស់ រាល់ព្រឹក» with the English line "Fresh coffee, every morning", and end with "Open daily 6 AM". Go straight ahead.
+> Make a modern, minimal 8-second silent vertical title card for a coffee shop called Kafe Demo. Khmer headline «កាហ្វេស្រស់ រាល់ព្រឹក» with the English line "Fresh coffee, every morning", and end with "Open daily 6 AM". Go straight ahead.
 
 ## Install
 
